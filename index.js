@@ -171,7 +171,7 @@ function handleLoadNotes(){
 }
 
 // wallpaper code
-links = ['images/samurai.jpg','images/pikachu.jpg','images/spiderman.jpg']
+links = ['images/samurai.jpg','images/pikachu.jpg','images/spiderman.jpg','images/cartoon.jpg','images/fantacy.jpg']
 function handleWallpaper(index){
   document.body.style.backgroundImage = `url(${links[index]})`
   document.body.style.backgroundSize = 'cover'
