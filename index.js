@@ -266,6 +266,7 @@ let music_xp = [['Melkam_wetat','musics/melkam_wetat.mp3','#85005767','images/ya
                 ['Guzo','musics/guzo.mp3','#85000067','images/music_background.jpg'],
                 ['Yenefs','musics/yenefs.mp3','#1b008567','images/music_background.jpg'],
                 ['Yiwedegnal_biye','musics/yiwedegn.mp3','#3a850067','images/music_background.jpg'],
+                ['Bayew_Bayew','musics/bayew_bayew.mp3','#175d7971','images/music_background.jpg'],
               ]
 
 function handleMusicRefresh(){

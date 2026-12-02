@@ -1,4 +1,4 @@
-## Hi there, I'm Eyosafit Samuel
+## Hi there, I'm Eyosafit Samuel.
 
 Liqlaqo OS is a web-based operating system built with HTML, CSS, and vanilla JavaScript. It can run in the browser 
 
